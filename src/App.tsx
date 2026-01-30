@@ -1,14 +1,7 @@
-import { useState } from 'react'
-import './App.css'
+import RefonteNotice from "./components/RefonteNotice";
 
 function App() {
-  return (
-    <>
-      <div>
-        <p className='border border-amber-300'>Mon portfolio</p>
-      </div>
-    </>
-  )
+  return <RefonteNotice />;
 }
 
-export default App
+export default App;
