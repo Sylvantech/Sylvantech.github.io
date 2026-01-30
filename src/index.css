@@ -1,1 +1,11 @@
 @import "tailwindcss";
+
+@layer base {
+  :root {
+    --background: oklch(0.88 0.02 70);
+  }
+
+  body {
+    background-color: var(--background);
+  }
+}
